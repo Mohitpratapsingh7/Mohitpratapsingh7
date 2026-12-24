@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="C:\Users\HP\OneDrive\Desktop\Mohit_Monochrome_GitHub_Profile_Final (1)\assets\profile-banner.png" alt="Mohit Pratap Singh — Aspiring Software Developer" width="100%">
+<img src="assets\profile-banner.png" alt="Mohit Pratap Singh — Aspiring Software Developer" width="100%">
 
 <br>
 
