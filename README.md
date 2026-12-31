@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light.svg">
   <img src="./dark.svg" width="100%" alt="Mohit Pratap Singh, Computer Science graduate. Projects: NEXUS DB and ShopKart.">
 </picture>
 
@@ -13,26 +13,26 @@
 I'm a Computer Science graduate working with Java, distributed systems and web development.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./experience-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./experience-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/experience-light.svg">
   <img src="./experience-dark.svg" width="100%" alt="Full Stack Developer Intern at Shylun Technologies, 2 months: built ShopKart">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./tech-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./tech-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tech-light.svg">
   <img src="./tech-dark.svg" width="100%" alt="Technology stack: Java, HTML5, CSS3, JavaScript, Node.js, Postman, REST APIs, MySQL, MongoDB, Git, GitHub">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./systems-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./systems-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/systems-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/systems-light.svg">
   <img src="./systems-dark.svg" width="100%" alt="Engineering systems: backend, data layer and product interface">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./work-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./work-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/work-light.svg">
   <img src="./work-dark.svg" width="100%" alt="Selected work: NEXUS DB, ShopKart and Java Codes">
 </picture>
 
@@ -43,14 +43,14 @@ I'm a Computer Science graduate working with Java, distributed systems and web d
 ## 04 / GitHub analytics
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./stats-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
   <img src="./stats-dark.svg" width="100%" alt="GitHub statistics, languages, streaks and contribution activity">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./connect-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./connect-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/connect-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/connect-light.svg">
   <img src="./connect-dark.svg" width="100%" alt="Connect: GitHub, LinkedIn, portfolio coming soon">
 </picture>
 
