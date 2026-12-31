@@ -1,99 +1,57 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img src="./dark.svg" width="100%" alt="Mohit Pratap Singh, Computer Science graduate. Projects: NEXUS DB and ShopKart.">
+</picture>
 
-<img src="assets\profile-banner.png" alt="Mohit Pratap Singh — Aspiring Software Developer" width="100%">
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Mohitpratapsingh7&label=PROFILE+VIEWS&color=0891b2&style=for-the-badge" alt="Profile views">
+</p>
 
-<br>
+## About
 
-### JAVA &nbsp; / &nbsp; FULL STACK DEVELOPMENT &nbsp; / &nbsp; PROBLEM SOLVING
+I'm a Computer Science graduate working with Java, distributed systems and web development.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Mohitpratapsingh7-161616?style=flat-square&logo=github&logoColor=white)](https://github.com/Mohitpratapsingh7)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./experience-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./experience-light.svg">
+  <img src="./experience-dark.svg" width="100%" alt="Full Stack Developer Intern at Shylun Technologies, 2 months: built ShopKart">
+</picture>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./tech-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./tech-light.svg">
+  <img src="./tech-dark.svg" width="100%" alt="Technology stack: Java, HTML5, CSS3, JavaScript, Node.js, Postman, REST APIs, MySQL, MongoDB, Git, GitHub">
+</picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./systems-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./systems-light.svg">
+  <img src="./systems-dark.svg" width="100%" alt="Engineering systems: backend, data layer and product interface">
+</picture>
 
-## 01 / ABOUT
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./work-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./work-light.svg">
+  <img src="./work-dark.svg" width="100%" alt="Selected work: NEXUS DB, ShopKart and Java Codes">
+</picture>
 
-I'm **Mohit Pratap Singh**, an aspiring software developer interested in building useful applications and continuously improving my engineering skills.
-
-- Focused on **Java** and **Full Stack Development**.
-- Exploring frontend development, backend technologies, databases, and API workflows.
-- Interested in problem-solving and learning through practical projects.
-- Preparing for software development **internship and placement** opportunities.
-- Open to collaboration, feedback, and opportunities to learn.
-
-## 02 / TECHNOLOGY STACK
-
-<div align="center">
-
-**PROGRAMMING**
-
-<img src="https://skillicons.dev/icons?i=java&theme=dark" alt="Java" />
-
-**FRONTEND**
-
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML, CSS, JavaScript" />
-
-**BACKEND & API**
-
-<img src="https://skillicons.dev/icons?i=nodejs,postman&theme=dark" alt="Node.js and Postman" />
-
-**DATABASES**
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="MySQL and MongoDB" />
-
-**DEVELOPER TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git and GitHub" />
-
-</div>
-
-**API Concepts:** REST APIs
-
-## 03 / SELECTED WORK
-
-<div align="center">
-
-<a href="https://github.com/Mohitpratapsingh7/java-codes">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohitpratapsingh7&repo=java-codes&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF" alt="Java Codes repository card">
-</a>
-
-</div>
-
-**Java Codes** — A repository for Java programming practice and coding exercises.
+[NEXUS DB](https://github.com/Mohitpratapsingh7/NEXUS-DB) · [ShopKart](https://github.com/Mohitpratapsingh7/shopkart-ecommerce) · [All repositories](https://github.com/Mohitpratapsingh7?tab=repositories)
 
 *More project showcases will be added as completed projects are documented and ready to present.*
 
-## 04 / GITHUB ANALYTICS
+## 04 / GitHub analytics
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./stats-light.svg">
+  <img src="./stats-dark.svg" width="100%" alt="GitHub statistics, languages, streaks and contribution activity">
+</picture>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mohitpratapsingh7&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=FFFFFF&text_color=C9D1D9&include_all_commits=true&rank_icon=github" alt="GitHub statistics">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./connect-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./connect-light.svg">
+  <img src="./connect-dark.svg" width="100%" alt="Connect: GitHub, LinkedIn, portfolio coming soon">
+</picture>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohitpratapsingh7&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9" alt="Most used languages">
-
-<br>
-
-<img src="https://streak-stats.demolab.com?user=Mohitpratapsingh7&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak">
-
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohitpratapsingh7&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph">
-
-</div>
-
-## 05 / CONNECT
-
-- **GitHub:** [@Mohitpratapsingh7](https://github.com/Mohitpratapsingh7)
-
-*Professional email and LinkedIn will be added when available.*
-
----
-
-<div align="center">
-
-*Building with curiosity. Learning with intent.*
-
-**DREAM &nbsp; / &nbsp; LEARN &nbsp; / &nbsp; BUILD**
-
-</div>
+[GitHub](https://github.com/Mohitpratapsingh7) · Portfolio coming soon
